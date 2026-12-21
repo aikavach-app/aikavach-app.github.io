@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Kavach — Privacy Policy and Disclaimer</title>
+<meta name="description" content="Privacy Policy and Disclaimer for the AI Kavach (AI કવચ) Android app.">
+<style>
+  :root{--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--blue:#1D4ED8;--bg:#F4F6FA;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans","Noto Sans Gujarati",system-ui,Roboto,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .logo{width:44px;height:44px;border-radius:12px;background:var(--blue);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  h1{font-size:24px;line-height:1.3;margin:0}
+  .sub{color:var(--muted);font-size:14px;margin:0}
+  nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
+  nav.toc a{background:#EEF3FF;color:var(--blue);text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
+  section.card{background:var(--card);border-radius:18px;padding:20px 20px 8px;margin-top:16px;box-shadow:0 1px 3px rgba(15,23,42,.08)}
+  h2{font-size:21px;margin:0 0 4px}
+  h3{font-size:17px;margin:22px 0 6px}
+  ul,ol{padding-left:22px;margin:8px 0}
+  li{margin:6px 0}
+  .meta{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;background:#F8FAFC;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0}
+  .meta b{color:var(--muted);font-weight:600}
+  code{font-family:monospace;font-size:.9em;background:#F1F5F9;border-radius:6px;padding:1px 6px;word-break:break-word}
+  a{color:var(--blue);word-break:break-word}
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+    <div>
+      <h1>AI Kavach (AI કવચ)</h1>
+      <p class="sub">Privacy Policy and Disclaimer · App version 2.5</p>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#disclaimer">Disclaimer</a>
+  </nav>
+
+  <section class="card" id="privacy">
+    <h2>Privacy Policy</h2>
+    <div class="meta">
+      <b>Effective date</b><span>21 December 2026</span>
+      <b>App</b><span>AI Kavach (package <code>com.aikavach.app</code>)</span>
+      <b>Developer</b><span>AI Kavach Team</span>
+      <b>Contact</b><span><a href="mailto:aikavachsupport@gmail.com">aikavachsupport@gmail.com</a></span>
+    </div>
+    <p>AI Kavach ("we", "the App") helps you spot fraud in messages, links, QR codes, calls and photos. Almost everything the App does happens on your phone. This policy explains what the App reads, what it keeps on your phone, and the one feature that sends data off your phone.</p>
+
+    <h3>1. Data kept only on your phone</h3>
+    <p>The following stays in the App's private storage on your phone. It is never sent to us or to anyone else:</p>
+    <ul>
+      <li><b>Messages, links and QR codes you check.</b> They are checked by offline rules inside the App (QR codes are read with jsQR and ZXing).</li>
+      <li><b>Check history.</b> The last 60 checked items, including up to 600 characters of each checked message or QR text, the sender name shown in the notification, and the result.</li>
+      <li><b>Family secret code and family members</b> (names and phone numbers you enter).</li>
+      <li><b>Safe numbers</b> you add so the App does not warn about their calls.</li>
+      <li><b>SOS notes</b> you type about a suspicious caller (number and details).</li>
+      <li><b>Settings:</b> language, on/off switches, WhatsApp-safety checklist progress, and the AI server address.</li>
+    </ul>
+    <p>You can erase all of this with <b>Settings → Delete all data</b>. Only the AI server address is kept, so the photo check keeps working. Uninstalling the App also erases everything.</p>
+
+    <h3>2. Permissions and why the App uses them</h3>
+    <ul>
+      <li><b>Notification access (<code>NotificationListenerService</code>).</b> The App reads notifications from:
+        <ul>
+          <li><b>WhatsApp and WhatsApp Business</b> — message text, to warn about fraud signs (OTP/PIN requests, "digital arrest" threats, APK and payment-trap links, WhatsApp-hijack codes, blackmail threats).</li>
+          <li><b>Internet calling apps</b> (WhatsApp, Skype, IMO, Botim, Telegram, Signal, Viber, Messenger, Google Meet, Zoom) — the caller name or number and call state, to warn about suspicious or very long calls.</li>
+          <li><b>SMS apps</b> — only to spot a WhatsApp verification code, a call-forwarding code (such as <code>*21*</code> or <code>*401*</code>) or a SIM-swap message. Other SMS are not saved.</li>
+        </ul>
+        This is done on your phone. Notifications are not uploaded or shared.</li>
+      <li><b>Call screening (<code>CallScreeningService</code>, optional).</b> Checks the incoming number on your phone to warn about foreign, hidden or 140-series numbers. The App never blocks calls and does not read or upload your call log.</li>
+      <li><b>Photos (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code>, optional).</b> Used to scan newly received WhatsApp photos for QR codes on your phone, and to open a photo you choose. Photos are not uploaded for this.</li>
+      <li><b>Notifications (<code>POST_NOTIFICATIONS</code>).</b> To show fraud warnings.</li>
+      <li><b>Internet.</b> Used only for the optional AI photo check (section 3) and to open web pages you tap, such as cybercrime.gov.in.</li>
+    </ul>
+
+    <h3>3. AI photo check (the only feature that sends data off your phone)</h3>
+    <p>This happens only when <b>you choose or share a photo and tap the AI check</b>:</p>
+    <ul>
+      <li>The photo is sent over an encrypted HTTPS connection to the App's server, which runs on <b>Cloudflare</b> (Cloudflare Workers).</li>
+      <li>That server forwards the photo to <b>Sightengine</b>, an AI image-analysis service, which returns the chance that the photo is AI-made or a deepfake. The server keeps the API key so it is not stored in the App.</li>
+      <li>The server only passes the photo through. It does not save the photo and returns only the two scores to the App.</li>
+      <li>Sightengine and Cloudflare handle the data under their own policies: <a href="https://sightengine.com/policies/privacy">Sightengine privacy policy</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</li>
+      <li>To limit misuse, the server counts checks per IP address for a short time.</li>
+    </ul>
+    <p>We do not sell your photos or use them for advertising.</p>
+
+    <h3>4. Sharing and security</h3>
+    <ul>
+      <li>We do not sell, rent or trade any personal data, and the App has no advertising or analytics.</li>
+      <li>When you tap "Send to family" or "Share", the text goes only to the app and contact you choose.</li>
+      <li>Cloud backup and device-to-device transfer of App data are turned off (<code>allowBackup="false"</code>), so your secret code and history are not copied to backups.</li>
+    </ul>
+
+    <h3>5. Children</h3>
+    <p>AI Kavach is a family-safety tool for general audiences. It does not knowingly collect personal information from children under 13.</p>
+
+    <h3>6. Changes and contact</h3>
+    <p>We may update this policy when features change or to meet Google Play and Indian data-protection requirements. The effective date above will change with each update. Questions or requests: <a href="mailto:aikavachsupport@gmail.com"><b>aikavachsupport@gmail.com</b></a>.</p>
+  </section>
+
+  <section class="card" id="disclaimer">
+    <h2>Disclaimer</h2>
+    <ol>
+      <li><b>Risk estimates only.</b> AI Kavach flags possible signs of fraud, phishing, deepfakes, risky APK or payment links and "digital arrest" scams. It uses offline rules on your phone and, only for the optional photo check, AI analysis by Sightengine through the App's Cloudflare server. Results are for awareness and are not 100% accurate: new scam methods may be missed, and genuine messages or links may sometimes get a warning.</li>
+      <li><b>Not a government or official app.</b> AI Kavach is an independent cyber-safety tool made by the AI Kavach Team. It is not affiliated with, endorsed by or run by the Government of India, the Police, CBI, ED, TRAI, RBI, NPCI, any Cyber Crime Cell, any bank, or WhatsApp / Meta.</li>
+      <li><b>Not financial or legal advice.</b> Always confirm urgent money requests, bank messages and emergency calls yourself by calling the official or saved number before you act.</li>
+      <li><b>In an emergency.</b> If you are being threatened or have lost money, end the call, ask your bank to freeze your account and cards, and report it to the National Cyber Crime Helpline <a href="tel:1930"><b>1930</b></a> or at <a href="https://cybercrime.gov.in">cybercrime.gov.in</a>. For danger to life, call <a href="tel:112"><b>112</b></a>.</li>
+    </ol>
+  </section>
+
+  <footer>© 2026 AI Kavach Team · AI Kavach (<code>com.aikavach.app</code>)</footer>
+</main>
+</body>
+</html>
